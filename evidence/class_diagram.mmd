@@ -1,0 +1,556 @@
+classDiagram
+    class ActivityLogger {
+        <<activity_logger.py>>
+        +__init__()
+        +log_action()
+        +log_error()
+        +write_entry()
+        +area_of()
+        +read_entries()
+        +filter_entries()
+        +summary()
+        +per_day()
+        +per_area()
+        +problems()
+        +error_bursts()
+    }
+    class AlgorithmTimer {
+        <<algorithm_timer.py>>
+        +__init__()
+        +check_repeats()
+        +average_ms()
+        +basket_pairs()
+        +measure()
+        +growth()
+        +in_line()
+        +heap_versus_sort()
+        +date_pairs()
+        +date_search()
+    }
+    class Dashboard {
+        <<app.py>>
+        +__init__()
+        +show()
+    }
+    class AssociationMiner {
+        <<association_miner.py>>
+        +__init__()
+        +mine()
+        +trio_candidates()
+        +count_candidates()
+        +keep_frequent()
+        +record_level()
+        +trio_rules()
+        +key()
+        +trios_in_baskets()
+        +findings()
+    }
+    class BasketAnalytics {
+        <<basket_analytics.py>>
+        +__init__()
+        +month_period()
+        +days_in_month()
+        +is_leap_year()
+        +year_period()
+        +where_period()
+        +summary()
+        +item_frequency()
+        +member_activity()
+        +daily_activity()
+        +percentile()
+        +spread()
+        +size_and_trip_values()
+        +concentration()
+        +worked_examples()
+        +calendar_days()
+        +unusual_days()
+        +monthly_activity()
+        +basket_sizes()
+        +average_basket_size()
+        +activity_key()
+        +summarise_records()
+        +member_profile()
+        +previous_period()
+        +key_figures()
+        +baskets_per_item()
+        +item_detail()
+        +trips_distribution()
+        +weekday_activity()
+        +busiest_and_quietest()
+        +insights()
+        +compare_years()
+        +item_trends()
+        +graph_for()
+        +miner_for()
+        +member_figures()
+        +member_habits()
+        +leaderboard()
+        +group_items()
+        +purchase_dates()
+        +member_trips()
+        +repeat_purchases()
+        +repeat_summary()
+        +repeat_findings()
+        +chance_of_repeat()
+        +days_between()
+        +median()
+        +basket_item_matrix()
+        +check_k()
+        +check_year()
+    }
+    class BasketDateTree {
+        <<basket_date_tree.py>>
+        +__init__()
+        +insert()
+        +build_balanced()
+        +find()
+        +range_search()
+        +in_order()
+        +height()
+        +check_date()
+    }
+    class DateNode {
+        <<basket_date_tree.py>>
+        +__init__()
+        +__repr__()
+    }
+    class BasketRepository {
+        <<basket_repository.py>>
+        +__init__()
+        +get_records()
+        +record_count()
+        +get_records_page()
+        +get_baskets_page()
+        +all_baskets()
+        +jump_page()
+        +member_trips()
+        +basket_count()
+        +date_range()
+        +get_basket_by_code()
+        +check_page()
+        +check_sort()
+        +get_basket()
+        +get_all_records()
+        +item_names()
+        +search()
+        +check_size_range()
+        +basket_sizes()
+        +popular_items()
+        +baskets_from()
+        +run_record_query()
+        +add_item()
+        +update_quantity()
+        +delete_item()
+        +apply_basket_changes()
+        +basket_difference()
+        +find_transaction_id()
+        +check_member()
+        +check_date()
+        +check_known_item()
+        +check_quantity()
+    }
+    class BasketSystem {
+        <<basket_system.py>>
+        +__init__()
+        +load_dataset()
+        +check_dataset()
+        +load_history()
+        +save_upload()
+        +has_data()
+        +close()
+    }
+    class CoOccurrenceGraph {
+        <<co_occurrence_graph.py>>
+        +__init__()
+        +add_basket()
+        +add_records()
+        +summary()
+        +also_bought()
+        +top_pairs()
+        +most_connected()
+        +lift_matrix()
+        +related_items()
+        +density()
+        +association()
+        +suggest_for()
+        +also_bought_rules()
+        +strongest_pairs()
+        +pair_features()
+        +best_rules()
+        +best()
+        +strongest_key()
+        +strongest_first()
+        +check_item()
+        +check_at_least_one()
+    }
+    class DataCleaner {
+        <<data_cleaner.py>>
+        +__init__()
+        +clean()
+        +clean_row()
+        +check_not_missing()
+        +parse_member_number()
+        +parse_date()
+        +rejections()
+        +profile()
+        +display_date()
+        +tidy_item()
+        +make_basket_id()
+        +group_baskets()
+    }
+    class DataLoader {
+        <<data_loader.py>>
+        +__init__()
+        +load()
+        +validate_columns()
+    }
+    class DatabaseManager {
+        <<database_manager.py>>
+        +__init__()
+        +create_tables()
+        +load_records()
+        +basket_snapshot()
+        +rollback_demo()
+        +clear_tables()
+        +table_counts()
+        +close()
+    }
+    class MemberSegmenter {
+        <<member_segmenter.py>>
+        +__init__()
+        +segment_of()
+        +segment()
+        +reason()
+        +profiles()
+        +median()
+    }
+    class NameMatcher {
+        <<name_matcher.py>>
+        +__init__()
+        +edit_distance()
+        +allowed()
+        +distance_to()
+        +contains()
+        +suggest()
+    }
+    class Page {
+        <<page.py>>
+        +__init__()
+        +draw()
+        +show_guide()
+        +go_to()
+        +show_error()
+        +log_change()
+        +show_records()
+        +show_table()
+        +export_button()
+        +choose_period()
+        +show_chart()
+        +page_controls()
+        +show_member_profile()
+        +member_profile_text()
+        +open_trip()
+        +explain_schema()
+        +log_time()
+    }
+    class ActivityLogPage {
+        <<page_activity_log.py>>
+        +draw()
+        +log_charts()
+        +log_table()
+        +log_all()
+        +log_changes()
+        +log_problems()
+        +error_bursts()
+    }
+    class ChartsPage {
+        <<page_charts.py>>
+        +draw()
+        +draw_row()
+        +chart_downloads()
+        +save_chart()
+        +chart_top_items()
+        +chart_over_time()
+        +readable_period()
+        +chart_years()
+        +chart_item_trends()
+        +chart_sizes()
+        +chart_members()
+        +chart_weekdays()
+        +chart_network()
+    }
+    class EditBasketsPage {
+        <<page_edit_baskets.py>>
+        +draw()
+        +choose_trip()
+        +edit_basket()
+        +edited_basket()
+        +describe_change()
+        +change_message()
+        +show_undo()
+        +show_edit_history()
+    }
+    class GlossaryPage {
+        <<page_glossary.py>>
+        +draw()
+        +terms()
+    }
+    class LoadDataPage {
+        <<page_load_data.py>>
+        +draw()
+        +show_current_dataset()
+        +check_file()
+        +show_check()
+        +show_profile()
+        +load_step()
+        +show_database_contents()
+        +show_settings()
+        +ai_ready_export()
+    }
+    class MembersPage {
+        <<page_members.py>>
+        +draw()
+        +choose_rules()
+        +segment_detail()
+        +leaderboards()
+        +explain_rules()
+    }
+    class OverviewPage {
+        <<page_overview.py>>
+        +draw()
+        +figure_tiles()
+        +month_label()
+        +change()
+        +insight_tiles()
+        +unusual_days_tile()
+        +shortcut_tiles()
+    }
+    class RelationshipsPage {
+        <<page_relationships.py>>
+        +draw()
+        +explain_measures()
+        +explain_algorithms()
+        +measured_costs()
+        +growth_sentences()
+        +rule_rows()
+        +suggestion_rows()
+        +basket_builder()
+        +relationships_explorer()
+        +relationships_compare()
+        +compare_card()
+        +relationships_pairs()
+        +pair_feature_export()
+        +relationships_trios()
+        +relationships_groups()
+        +lift_heat_map()
+        +relationships_connected()
+        +suggestion_test()
+        +show_test_result()
+    }
+    class SearchPage {
+        <<page_search.py>>
+        +draw()
+        +did_you_mean()
+        +use_suggestion()
+        +describe_filters()
+    }
+    class SqlPage {
+        <<page_sql.py>>
+        +draw()
+        +sql_library()
+        +query_value()
+        +sql_typed()
+        +show_query_result()
+        +show_plan()
+        +data_checks()
+        +transactions()
+    }
+    class StatisticsPage {
+        <<page_statistics.py>>
+        +draw()
+        +show_key_figures()
+        +statistics_items()
+        +statistics_members()
+        +statistics_activity()
+        +statistics_sizes()
+        +show_spread()
+        +show_concentration()
+        +statistics_repeats()
+    }
+    class DataStructuresPage {
+        <<page_structures.py>>
+        +draw()
+        +graph_demo()
+        +heap_demo()
+        +date_tree()
+        +short_ms()
+        +scale_test()
+    }
+    class ViewRecordsPage {
+        <<page_view_records.py>>
+        +draw()
+        +records_jump_controls()
+        +request_jump()
+        +records_jump()
+        +show_basket_details()
+        +open_basket()
+        +basket_suggestions()
+        +open_in_editor()
+        +export_view()
+    }
+    class QueryLibrary {
+        <<query_library.py>>
+        +__init__()
+        +names()
+        +groups()
+        +run()
+        +checked_values()
+        +run_checks()
+        +run_typed()
+        +checked_select()
+        +plan()
+        +plan_typed()
+        +plan_steps()
+        +explain_step()
+        +plan_summary()
+        +schema()
+        +table_counts()
+    }
+    class RankingHeap {
+        <<ranking_heap.py>>
+        +__init__()
+        +is_empty()
+        +pop_best()
+        +take_best()
+    }
+    class RecommendationEvaluator {
+        <<recommendation_evaluator.py>>
+        +__init__()
+        +check_cutoff()
+        +split()
+        +test_cases()
+        +popular_ranking()
+        +together_ranking()
+        +lift_ranking()
+        +random_chance()
+        +evaluate()
+        +findings()
+    }
+    class ReportExporter {
+        <<report_exporter.py>>
+        +__init__()
+        +export_records()
+        +export_table()
+    }
+    class ScaleTester {
+        <<scale_tester.py>>
+        +__init__()
+        +copied_rows()
+        +milliseconds()
+        +measure()
+        +build_and_search()
+        +growth_rows()
+        +save()
+        +read()
+    }
+    class Settings {
+        <<settings.py>>
+        +__init__()
+        +read_line()
+        +checked()
+        +get()
+        +rows()
+    }
+    class VisualisationService {
+        <<visualisation_service.py>>
+        +top_items_chart()
+        +member_activity_chart()
+        +activity_chart()
+        +year_comparison_chart()
+        +item_trend_chart()
+        +weekday_chart()
+        +basket_size_chart()
+        +segment_chart()
+        +scale_chart()
+        +lift_heatmap()
+        +lorenz_chart()
+        +repeat_chart()
+        +co_occurrence_chart()
+        +group_chart()
+        +node_labels()
+        +finish()
+        +paint()
+        +paper()
+        +printed()
+        +save()
+        +check_not_empty()
+    }
+    AlgorithmTimer *-- BasketDateTree : creates
+    AlgorithmTimer *-- CoOccurrenceGraph : creates
+    AlgorithmTimer *-- RankingHeap : creates
+    AlgorithmTimer o-- BasketAnalytics : is given
+    Dashboard *-- ActivityLogPage : creates
+    Dashboard *-- ChartsPage : creates
+    Dashboard *-- DataStructuresPage : creates
+    Dashboard *-- EditBasketsPage : creates
+    Dashboard *-- GlossaryPage : creates
+    Dashboard *-- LoadDataPage : creates
+    Dashboard *-- MembersPage : creates
+    Dashboard *-- OverviewPage : creates
+    Dashboard *-- RelationshipsPage : creates
+    Dashboard *-- SearchPage : creates
+    Dashboard *-- SqlPage : creates
+    Dashboard *-- StatisticsPage : creates
+    Dashboard *-- ViewRecordsPage : creates
+    Dashboard o-- BasketSystem : is given
+    BasketAnalytics *-- AssociationMiner : creates
+    BasketAnalytics *-- BasketRepository : creates
+    BasketAnalytics *-- CoOccurrenceGraph : creates
+    BasketAnalytics *-- RankingHeap : creates
+    BasketAnalytics o-- DatabaseManager : is given
+    BasketDateTree *-- DateNode : creates
+    BasketRepository *-- DataCleaner : creates
+    BasketRepository o-- DatabaseManager : is given
+    BasketSystem *-- ActivityLogger : creates
+    BasketSystem *-- BasketAnalytics : creates
+    BasketSystem *-- BasketRepository : creates
+    BasketSystem *-- DataCleaner : creates
+    BasketSystem *-- DataLoader : creates
+    BasketSystem *-- DatabaseManager : creates
+    BasketSystem *-- QueryLibrary : creates
+    BasketSystem *-- ReportExporter : creates
+    BasketSystem *-- Settings : creates
+    BasketSystem *-- VisualisationService : creates
+    CoOccurrenceGraph *-- DataCleaner : creates
+    CoOccurrenceGraph *-- RankingHeap : creates
+    Page o-- BasketSystem : is given
+    Page <|-- ActivityLogPage
+    Page <|-- ChartsPage
+    Page <|-- EditBasketsPage
+    Page <|-- GlossaryPage
+    GlossaryPage *-- NameMatcher : creates
+    Page <|-- LoadDataPage
+    Page <|-- MembersPage
+    MembersPage *-- MemberSegmenter : creates
+    Page <|-- OverviewPage
+    Page <|-- RelationshipsPage
+    RelationshipsPage *-- AlgorithmTimer : creates
+    RelationshipsPage *-- RecommendationEvaluator : creates
+    Page <|-- SearchPage
+    SearchPage *-- NameMatcher : creates
+    Page <|-- SqlPage
+    Page <|-- StatisticsPage
+    Page <|-- DataStructuresPage
+    DataStructuresPage *-- AlgorithmTimer : creates
+    Page <|-- ViewRecordsPage
+    QueryLibrary o-- DatabaseManager : is given
+    RecommendationEvaluator *-- CoOccurrenceGraph : creates
+    RecommendationEvaluator *-- DataCleaner : creates
+    RecommendationEvaluator *-- RankingHeap : creates
+    ScaleTester *-- AssociationMiner : creates
+    ScaleTester *-- BasketAnalytics : creates
+    ScaleTester *-- BasketDateTree : creates
+    ScaleTester *-- CoOccurrenceGraph : creates
+    ScaleTester *-- DataCleaner : creates
+    ScaleTester *-- DatabaseManager : creates
+    note "Errors: AnalyticsError, DataLoadError, DatabaseError, DateTreeError, EvaluationError, ExportError, GraphError, LoggerError, MatchError, MiningError, QueryError, RepositoryError, ScaleError, SegmentError, SettingsError, TimerError, VisualisationError all inherit BasketSystemError"
