@@ -1,0 +1,55 @@
+/* Bento tiles (design D-62 "Midnight produce", exception E-10). Streamlit gives a container made with key="..." the
+   CSS class "st-key-...", so any container whose key starts with "tile_lime", "tile_coral" or "tile_sky" is coloured
+   here. Everything else (the dark board, lime buttons, crisp corners) comes from the theme in .streamlit/config.toml. */
+
+div[class*="st-key-tile_lime"] {
+    background-color: #C6F24E;
+    border-color: #C6F24E;
+    color: #1A2200;
+}
+
+div[class*="st-key-tile_coral"] {
+    background-color: #FF7A59;
+    border-color: #FF7A59;
+    color: #2B0E05;
+}
+
+div[class*="st-key-tile_sky"] {
+    background-color: #7FD1FF;
+    border-color: #7FD1FF;
+    color: #062433;
+}
+
+/* On a bright tile every piece of text (label, big number, change and help icon) takes the tile's dark text
+   colour; the theme's light text would disappear. */
+div[class*="st-key-tile_lime"] *,
+div[class*="st-key-tile_coral"] *,
+div[class*="st-key-tile_sky"] * {
+    color: inherit !important;
+}
+
+/* The months covered sit on a dark pill by default; on the lime tile the pill is see-through instead. */
+div[class*="st-key-tile_lime"] [data-testid="stMetricDelta"] {
+    background-color: transparent;
+}
+
+/* The trend line on the lime tile: drawn dark, with a faint dark fill, over the tile's own colour. Only the line
+   and the area under it are changed, not the chart's frame or its invisible hover areas. */
+div[class*="st-key-tile_lime"] svg {
+    background-color: transparent !important;
+}
+div[class*="st-key-tile_lime"] svg g.mark-line path {
+    stroke: #1A2200 !important;
+}
+div[class*="st-key-tile_lime"] svg g.mark-area path {
+    fill: rgba(26, 34, 0, 0.18) !important;
+}
+div[class*="st-key-tile_lime"] svg g.mark-symbol path {
+    fill: #1A2200 !important;
+}
+
+/* The one rule outside the tiles: Streamlit always writes white text on primary buttons, which cannot be read on
+   neon lime, so primary buttons get the dark text used on the lime tile. */
+button[data-testid="stBaseButton-primary"] {
+    color: #1A2200;
+}
