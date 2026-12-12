@@ -1,0 +1,29 @@
+# Streamlit settings for this project (read automatically by "streamlit run app.py").
+[server]
+address = "localhost"   # only this computer can open the dashboard
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"  # hides Streamlit's own Deploy button and developer options; the app is not deployed (D-84)
+
+# "Midnight produce" theme (decision D-62, replacing D-39's "Fresh grocer"): a dark board with neon lime buttons,
+# coral and sky accents and crisp corners. The coloured bento tiles themselves are in bento.css (E-10).
+[theme]
+base = "dark"
+primaryColor = "#C6F24E"              # neon lime: buttons, sliders, selected options
+backgroundColor = "#121417"           # the board
+secondaryBackgroundColor = "#1E2228"  # input boxes, code backgrounds
+textColor = "#E6E8EC"
+borderColor = "#2A2E36"
+dataframeHeaderBackgroundColor = "#1E2228"
+baseRadius = "0.5rem"                 # crisp corners
+buttonRadius = "0.25rem"
+showWidgetBorder = true
+greenColor = "#C6F24E"                # rises shown in lime
+redColor = "#FF7A59"                  # falls shown in coral
+blueColor = "#7FD1FF"
+chartCategoricalColors = ["#C6F24E", "#FF7A59", "#7FD1FF", "#9097A3", "#F2C94C"]
