@@ -1,0 +1,15 @@
+# Settings for the Supermarket Basket Data Management and AI-Ready Analytics System (D-64).
+# One setting per line as:  name = value
+# Lines starting with # are notes. Delete a line to go back to that setting's default.
+# The dashboard reads this file when it starts; restart it after a change.
+
+# Where the data lives
+database_path = output/basket.db
+output_folder = output
+dataset_path = data/Supermarket_dataset_PAI.csv
+
+# Item links: the fewest baskets two items must share before a link counts for lift and suggestions
+min_shared_baskets = 20
+
+# View records: rows on each page at first (the page also offers 25, 50 and 100)
+rows_per_page = 25
